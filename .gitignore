@@ -1,0 +1,18 @@
+# python
+venv/
+__pycache__/
+*.pyc
+
+# face data and logs (never push these)
+dataset/
+unknown_faces/
+encodings.pickle
+attendance.csv
+unknown_log.csv
+
+# os and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
